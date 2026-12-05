@@ -1,0 +1,40 @@
+--- Step 1: initial plan ---
+
+=== STUDY PLAN (speed factor 1.0, 4h/day) ===
+2026-12-07 AI Project Viva: 2.0h | ML Assignment: 2.0h
+2026-12-08 AI Project Viva: 2.0h | ML Assignment: 2.0h
+2026-12-09 AI Project Viva: 1.0h | Statistics Quiz: 2.0h | ML Assignment: 1.0h
+2026-12-10 Statistics Quiz: 1.0h | DBMS Revision: 2.0h | ML Assignment: 1.0h
+2026-12-11 DBMS Revision: 2.0h | ML Assignment: 2.0h
+2026-12-12 DBMS Revision: 2.0h
+All deadlines look feasible.
+
+--- Step 2: student spent 2h but only covered 1h of estimated work (slower) ---
+
+=== STUDY PLAN (speed factor 1.3, 4h/day) ===
+2026-12-07 AI Project Viva: 2.0h | ML Assignment: 2.0h
+2026-12-08 AI Project Viva: 2.0h | ML Assignment: 2.0h
+2026-12-09 AI Project Viva: 1.2h | DBMS Revision: 2.0h | Statistics Quiz: 0.8h
+2026-12-10 Statistics Quiz: 2.0h | DBMS Revision: 2.0h
+2026-12-11 ML Assignment: 2.0h | DBMS Revision: 2.0h
+2026-12-12 ML Assignment: 2.0h | DBMS Revision: 1.8h
+2026-12-13 ML Assignment: 2.0h
+2026-12-14 ML Assignment: 0.4h
+WARNING: 'Statistics Quiz': 1.1h cannot be scheduled before its deadline / within the horizon.
+
+--- Step 3: availability drops to 2h/day -> agent replans ---
+
+=== STUDY PLAN (speed factor 1.3, 2h/day) ===
+2026-12-07 AI Project Viva: 2.0h
+2026-12-08 AI Project Viva: 2.0h
+2026-12-09 AI Project Viva: 1.2h | ML Assignment: 0.8h
+2026-12-10 ML Assignment: 2.0h
+2026-12-11 ML Assignment: 2.0h
+2026-12-12 ML Assignment: 2.0h
+2026-12-13 ML Assignment: 2.0h
+2026-12-14 ML Assignment: 1.6h
+WARNING: 'Statistics Quiz' is at risk: 9.1h of work due within 4 day(s) but only 8.0h free.
+WARNING: 'DBMS Revision' is at risk: 16.9h of work due within 6 day(s) but only 12.0h free.
+WARNING: 'ML Assignment' is at risk: 27.3h of work due within 8 day(s) but only 16.0h free.
+WARNING: 'DBMS Revision': 7.8h cannot be scheduled before its deadline / within the horizon.
+WARNING: 'Statistics Quiz': 3.9h cannot be scheduled before its deadline / within the horizon.
